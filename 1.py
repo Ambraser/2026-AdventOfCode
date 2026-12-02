@@ -14,6 +14,3 @@ for line in f :
 
 sorted = dict(sorted(count.items(), key = lambda item: item[1]))
 print(sorted)
-
-
-
